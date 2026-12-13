@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SSI_AlgEwolucyjne")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e00c6f741e51012d31f49585ec331f0a04feb174")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+b19189807e4110e43fb9a82277d7ad869252541e")]
 [assembly: System.Reflection.AssemblyProductAttribute("SSI_AlgEwolucyjne")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SSI_AlgEwolucyjne")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

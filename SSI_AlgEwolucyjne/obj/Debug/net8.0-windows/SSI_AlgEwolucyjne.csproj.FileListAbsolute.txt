@@ -1,0 +1,17 @@
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\bin\Debug\net8.0-windows\SSI_AlgEwolucyjne.exe
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\bin\Debug\net8.0-windows\SSI_AlgEwolucyjne.deps.json
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\bin\Debug\net8.0-windows\SSI_AlgEwolucyjne.runtimeconfig.json
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\bin\Debug\net8.0-windows\SSI_AlgEwolucyjne.dll
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\bin\Debug\net8.0-windows\SSI_AlgEwolucyjne.pdb
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.Form1.resources
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.csproj.GenerateResource.cache
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.AssemblyInfoInputs.cache
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.AssemblyInfo.cs
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.csproj.CoreCompileInputs.cache
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.sourcelink.json
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.dll
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\refint\SSI_AlgEwolucyjne.dll
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.pdb
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\SSI_AlgEwolucyjne.genruntimeconfig.cache
+C:\Users\Lenovo\Desktop\SSI_Grupowanie\SSI_Grupowanie\SSI_AlgEwolucyjne\obj\Debug\net8.0-windows\ref\SSI_AlgEwolucyjne.dll
