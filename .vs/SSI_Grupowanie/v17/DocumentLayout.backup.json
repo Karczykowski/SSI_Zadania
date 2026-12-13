@@ -3,6 +3,10 @@
   "WorkspaceRootPath": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\",
   "Documents": [
     {
+      "AbsoluteMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|c:\\users\\lenovo\\desktop\\ssi_grupowanie\\ssi_grupowanie\\ssi_algewolucyjne\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
       "AbsoluteMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\ssi_algewolucyjne\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
@@ -11,12 +15,20 @@
       "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|c:\\users\\lenovo\\desktop\\ssi_grupowanie\\ssi_grupowanie\\ssi_algewolucyjne\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|c:\\users\\lenovo\\desktop\\ssi_grupowanie\\ssi_grupowanie\\ssi_algewolucyjne\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|c:\\users\\lenovo\\desktop\\ssi_grupowanie\\ssi_grupowanie\\ssi_algewolucyjne\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\form2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|c:\\users\\lenovo\\desktop\\ssi_grupowanie\\ssi_grupowanie\\ssi_algewolucyjne\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\class2.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|c:\\users\\lenovo\\desktop\\ssi_grupowanie\\ssi_grupowanie\\ssi_algewolucyjne\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{57963803-0B5A-410D-B898-CCB60FD29A9F}|SSI_AlgEwolucyjne\\SSI_AlgEwolucyjne.csproj|solutionrelative:ssi_algewolucyjne\\class1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,17 +38,55 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 3,
+          "SelectedChildIndex": 2,
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 1,
+              "DocumentIndex": 5,
+              "Title": "Class2.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Class2.cs",
+              "RelativeDocumentMoniker": "SSI_AlgEwolucyjne\\Class2.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Class2.cs",
+              "RelativeToolTip": "SSI_AlgEwolucyjne\\Class2.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAIAtwFMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:34:40.688Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Form2.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form2.cs",
+              "RelativeDocumentMoniker": "SSI_AlgEwolucyjne\\Form2.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form2.cs",
+              "RelativeToolTip": "SSI_AlgEwolucyjne\\Form2.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAQwFEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:25:50.549Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form2.cs [Projekt]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form2.cs",
+              "RelativeDocumentMoniker": "SSI_AlgEwolucyjne\\Form2.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form2.cs [Projekt]",
+              "RelativeToolTip": "SSI_AlgEwolucyjne\\Form2.cs [Projekt]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-13T08:25:14.467Z",
+              "EditorCaption": " [Projekt]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
               "Title": "Form1.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form1.cs",
               "RelativeDocumentMoniker": "SSI_AlgEwolucyjne\\Form1.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form1.cs*",
-              "RelativeToolTip": "SSI_AlgEwolucyjne\\Form1.cs*",
-              "ViewState": "AgIAAB0AAAAAmpmZmZkrwDQAAAAgAAAAAAAAAA==",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form1.cs",
+              "RelativeToolTip": "SSI_AlgEwolucyjne\\Form1.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAawDoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T07:56:45.665Z",
               "EditorCaption": ""
@@ -49,30 +99,31 @@
               "RelativeDocumentMoniker": "SSI_AlgEwolucyjne\\Program.cs",
               "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Program.cs",
               "RelativeToolTip": "SSI_AlgEwolucyjne\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAlAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-12-13T07:56:39.544Z"
+              "WhenOpened": "2026-12-13T07:56:39.544Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 2,
+              "DocumentIndex": 6,
               "Title": "Class1.cs",
               "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Class1.cs",
               "RelativeDocumentMoniker": "SSI_AlgEwolucyjne\\Class1.cs",
               "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Class1.cs",
               "RelativeToolTip": "SSI_AlgEwolucyjne\\Class1.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAABIAAACgMjMzM7MqwBsAAABBAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T07:56:36.21Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 0,
+              "DocumentIndex": 1,
               "Title": "Form1.cs [Projekt]",
               "DocumentMoniker": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form1.cs",
               "RelativeDocumentMoniker": "SSI_AlgEwolucyjne\\Form1.cs",
-              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form1.cs [Projekt]*",
-              "RelativeToolTip": "SSI_AlgEwolucyjne\\Form1.cs [Projekt]*",
+              "ToolTip": "C:\\Users\\Lenovo\\Desktop\\SSI_Grupowanie\\SSI_Grupowanie\\SSI_AlgEwolucyjne\\Form1.cs [Projekt]",
+              "RelativeToolTip": "SSI_AlgEwolucyjne\\Form1.cs [Projekt]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-12-13T07:56:25.103Z",
               "EditorCaption": " [Projekt]"

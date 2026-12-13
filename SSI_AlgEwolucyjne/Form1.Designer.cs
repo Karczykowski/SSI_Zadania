@@ -92,6 +92,7 @@
             // 
             // numericUpDown2
             // 
+            numericUpDown2.DecimalPlaces = 1;
             numericUpDown2.Location = new Point(341, 132);
             numericUpDown2.Name = "numericUpDown2";
             numericUpDown2.Size = new Size(150, 27);
